@@ -12,6 +12,8 @@ Script ini akan membersihkan 6 area utama pada sistem Windows:
 5. **Recycle Bin** - Mengosongkan tempat sampah secara otomatis.
 6. **DNS Cache** (`ipconfig /flushdns`) - Menyegarkan koneksi internet/jaringan.
 
+![Screenshot](screenshot.png)
+
 > ⭐ **Fitur Tambahan:** Script ini dilengkapi dengan **Auto-Admin Privilege Escalation**. Jika pengguna hanya melakukan *double-click*, script akan otomatis meminta izin Administrator agar pembersihan folder sistem dapat berjalan tanpa pesan *Access Denied*.
 
 ## 🚀 Cara Penggunaan
